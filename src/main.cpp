@@ -1,10 +1,7 @@
-#include "server.h"
-
-#include <memory>
-#include <vector>
-#include <string>
-
+#include <cstdio>
+#include <cstdlib>
 
 int main(int argc, char** argv) {
-    std::vector<std::string> arguments(argv + 1, argv + argc);
+    std::printf("Hello, world!\n");
+    return EXIT_SUCCESS;
 }
